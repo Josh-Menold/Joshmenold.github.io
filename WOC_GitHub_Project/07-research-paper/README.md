@@ -1,0 +1,2 @@
+# Research paper
+The research paper discusses benefits, limitations, the expert interview, business intelligence and implementation implications. Confirm Jordan's organization and actual interview date, and verify the transcript represents a personally conducted interview before submission. The separate transcript is not included in this repository package to avoid sharing interview material without permission; upload it to the private course submission if required and authorized.

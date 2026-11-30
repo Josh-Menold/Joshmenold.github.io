@@ -1,0 +1,2 @@
+# Lab 4 — Vibe-coded prototype
+**Status:** New WOC front-end demo for final assembly. Open `index.html` in a browser, select a channel, and observe updated KPI totals. It uses the real aggregate dataset; no live customer data or backend connection. `../02-database-logic/` contains an independently runnable SQLite proof of concept. Add the original semester backend prototype and its screenshots or source code; this is not evidence of its earlier completion.

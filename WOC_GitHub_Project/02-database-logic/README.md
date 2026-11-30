@@ -1,0 +1,4 @@
+# Lab 2 — Database logic & solution concept
+**Status:** Proposed schema created for final assembly; replace or supplement with the original lab SQL artifact.
+
+Ad performance stores campaign totals. A pseudonymous customer key and purchase identifier enable first-purchase deduplication. A nullable attributed ad ID preserves unmatched orders. First-purchase analysis requires complete historical purchase coverage; missing history can incorrectly classify returning customers as new. The existing CSV is aggregate advertising data, not a purchase log. `schema.sql` is executable in SQLite; `load_demo.py` loads the supplied campaign data and prints channel results. No customer records are fabricated. Attribution views remain empty of actual new-customer counts until verified purchase records are loaded.

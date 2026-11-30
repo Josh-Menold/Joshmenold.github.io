@@ -1,0 +1,8 @@
+Risk,Impact,Likelihood,Priority,Mitigation,Owner
+Unauthorized customer data access,High,Medium,High,Role-based access and MFA; restrict customer identifiers,IT security lead
+Tracking code failures,High,Medium,High,Validate campaign identifiers and monitor unmatched purchases,Marketing analytics lead
+Duplicate records,Medium,Medium,Medium,Unique purchase IDs and reconciliation checks,Data owner
+False attribution or inflated ROAS,High,High,High,Controlled holdout tests and documented attribution rules,Marketing lead
+Vendor or cloud outage,Medium,Medium,Medium,Export backups and documented recovery process,IT lead
+AI-generated inaccurate recommendations,High,Medium,High,Human review and approved aggregate data only,Analytics lead
+Privacy exposure through public dashboards,High,Medium,High,Aggregate data only and private access by default,Privacy owner
